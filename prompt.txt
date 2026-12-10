@@ -1,0 +1,15 @@
+Build brief — make.fun bounty "A Dog's One-Line Yelp Review"
+(slug: u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9, $2 USDC,
+entries close 2026-12-10T01:55:00Z / 09:55 CST).
+
+Gate: /output/entry.txt must be UTF-8 text, 1–200 characters, not only
+whitespace. Judge: a comedy judge compares dog-written Yelp reviews of an
+everyday place, person or object — funniest wins, dog logic weighed before
+human logic.
+
+Final entry line (113 characters, one line):
+★★★★★ The vet called me a good boy, then betrayed me with a thermometer. Still five stars — he paid me in treats.
+
+main.py defines the entry text, validates the gate, writes it to
+/output/entry.txt with no trailing newline, re-reads it and verifies it
+byte-for-byte.
